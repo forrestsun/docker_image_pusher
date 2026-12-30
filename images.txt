@@ -11,3 +11,4 @@ criyle/go-judge
 #qdrant/qdrant
 node:20-bookworm-slim
 fatedier/frp
+alpine/java:17-jdk
